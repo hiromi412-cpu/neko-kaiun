@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>猫と楽しむ「お清め・開運」ハウスケア</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700&family=Noto+Sans+JP:wght@300;500&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            background-color: #fcfaf7;
+            color: #4a4a4a;
+            margin: 0;
+            padding: 0;
+        }
+        h1, h2, h3 {
+            font-family: 'Zen Maru Gothic', sans-serif;
+        }
+        /* ヒーローセクションの背景設定 */
+        .hero-bg {
+            background: linear-gradient(rgba(255,255,255,0.6), rgba(255,255,255,0.6)), 
+                        url('https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            min-height: 80vh; /* 高さをしっかり確保 */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding-top: 80px; /* ナビゲーションバー分の余白を確保 */
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            transition: all 0.3s ease;
+        }
+        /* ナビゲーションの透過背景とぼかし */
+        nav {
+            backdrop-filter: blur(8px);
+            background-color: rgba(255, 255, 255, 0.9);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="p-4 md:p-6 flex justify-between items-center fixed top-0 w-full z-50 shadow-sm border-b border-orange-50">
+        <div class="text-xl md:text-2xl font-bold text-orange-400 flex items-center gap-2">
+            <span>🐾</span> 猫と開運の家
+        </div>
+        <div class="hidden md:flex gap-8 text-sm font-medium">
+            <a href="#concept" class="hover:text-orange-400 transition">コンセプト</a>
+            <a href="#cleaning" class="hover:text-orange-400 transition">お掃除の知恵</a>
+            <a href="#interior" class="hover:text-orange-400 transition">開運インテリア</a>
+            <a href="#contact" class="hover:text-orange-400 transition text-orange-400 border border-orange-400 px-4 py-1 rounded-full">お問い合わせ</a>
+        </div>
+        <!-- Mobile Menu Icon (Placeholder) -->
+        <div class="md:hidden text-orange-400 text-2xl">☰</div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero-bg px-4">
+        <div class="max-w-4xl mx-auto text-center">
+            <div class="inline-block bg-white/80 border border-orange-200 text-orange-600 px-6 py-2 rounded-full text-sm font-bold mb-6 shadow-sm">
+                猫が教える、最高に心地よい暮らし
+            </div>
+            <h1 class="text-4xl md:text-6xl font-bold text-gray-800 mb-8 leading-tight">
+                猫がくつろぐ場所は、<br>
+                運気がめぐるパワースポット。
+            </h1>
+            <p class="text-base md:text-xl text-gray-600 mb-10 leading-relaxed max-w-2xl mx-auto">
+                お掃除のプロの技術と、猫への深い愛情。<br class="hidden md:block">
+                猫にとって安全な「お清め」が、あなたと愛猫に幸運を運びます。
+            </p>
+            <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                <button class="bg-orange-400 hover:bg-orange-500 text-white px-10 py-4 rounded-full text-lg shadow-lg transition transform hover:scale-105">
+                    今日から始める開運ケア
+                </button>
+                <button class="bg-white border-2 border-orange-400 text-orange-400 hover:bg-orange-50 px-10 py-4 rounded-full text-lg shadow-md transition">
+                    メソッドを詳しく見る
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Core Philosophy -->
+    <section id="concept" class="py-24 px-6 max-w-5xl mx-auto text-center">
+        <h2 class="text-3xl font-bold mb-4 relative inline-block">
+            なぜ「猫」と「お掃除」なのか？
+        </h2>
+        <div class="w-24 h-1 bg-orange-200 mx-auto mb-12 rounded"></div>
+        <div class="grid md:grid-cols-3 gap-12">
+            <div class="flex flex-col items-center p-6 bg-white rounded-3xl shadow-sm border border-orange-50">
+                <div class="w-16 h-16 bg-orange-100 rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">🐈</div>
+                <h3 class="font-bold text-xl mb-4">猫は「気」の専門家</h3>
+                <p class="text-sm text-gray-500 leading-relaxed">猫が一番リラックスしている場所は、家の中でもっともエネルギーが良い場所。その「猫センサー」を住まいづくりに活かします。</p>
+            </div>
+            <div class="flex flex-col items-center p-6 bg-white rounded-3xl shadow-sm border border-orange-50">
+                <div class="w-16 h-16 bg-blue-100 rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">✨</div>
+                <h3 class="font-bold text-xl mb-4">プロのお清め技術</h3>
+                <p class="text-sm text-gray-500 leading-relaxed">ハウスクリーニングのプロとして、猫の健康を損なわないナチュラルで強力なお掃除メソッドを伝授します。</p>
+            </div>
+            <div class="flex flex-col items-center p-6 bg-white rounded-3xl shadow-sm border border-orange-50">
+                <div class="w-16 h-16 bg-purple-100 rounded-2xl flex items-center justify-center text-3xl mb-6 shadow-inner">🔮</div>
+                <h3 class="font-bold text-xl mb-4">運気を整える</h3>
+                <p class="text-sm text-gray-500 leading-relaxed">汚れを「邪気」として取り除き、猫と人間が共に幸運を受け取れる体質に住まいをアップデートします。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Content Blocks -->
+    <section id="cleaning" class="bg-orange-50 py-24 px-6">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-3xl font-bold mb-4">開運コンテンツ・メニュー</h2>
+                <p class="text-gray-500">猫と一緒に、今日からできるお清め習慣</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Blog Item 1 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card border border-orange-100">
+                    <img src="https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="掃除をする猫" class="h-56 w-full object-cover">
+                    <div class="p-8">
+                        <span class="text-xs font-bold text-blue-500 tracking-widest uppercase">Cleaning</span>
+                        <h3 class="font-bold text-xl mt-3 mb-4 leading-snug">猫の「ゴロゴロ」を増やす、魔法の床拭き術</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">猫が直接触れる床。プロが選ぶ安心安全な「重曹水」を使ったお清めテクニックをご紹介。</p>
+                        <a href="#" class="text-orange-400 font-bold text-sm flex items-center gap-1 hover:gap-2 transition-all">続きを読む <span>→</span></a>
+                    </div>
+                </div>
+
+                <!-- Blog Item 2 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card border border-orange-100">
+                    <img src="https://images.unsplash.com/photo-1574158622682-e40e69881006?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="窓辺の猫" class="h-56 w-full object-cover">
+                    <div class="p-8">
+                        <span class="text-xs font-bold text-purple-500 tracking-widest uppercase">Fortune</span>
+                        <h3 class="font-bold text-xl mt-3 mb-4 leading-snug">幸運は窓から。猫と一緒に「光」を呼び込む</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">窓辺を整えることで入ってくる良い気。猫にとっても最高のひなたぼっこスポットを作る方法。</p>
+                        <a href="#" class="text-orange-400 font-bold text-sm flex items-center gap-1 hover:gap-2 transition-all">続きを読む <span>→</span></a>
+                    </div>
+                </div>
+
+                <!-- Blog Item 3 -->
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm card border border-orange-100">
+                    <img src="https://images.unsplash.com/photo-1511044568932-338cba0ad803?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="寝ている猫" class="h-56 w-full object-cover">
+                    <div class="p-8">
+                        <span class="text-xs font-bold text-orange-500 tracking-widest uppercase">Life</span>
+                        <h3 class="font-bold text-xl mt-3 mb-4 leading-snug">プロが教える、抜け毛＝邪気 払拭のススメ</h3>
+                        <p class="text-gray-600 text-sm leading-relaxed mb-6">放置された抜け毛は運気を停滞させる原因に？効率的かつ猫が嫌がらない集毛のコツ。</p>
+                        <a href="#" class="text-orange-400 font-bold text-sm flex items-center gap-1 hover:gap-2 transition-all">続きを読む <span>→</span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="bg-white border-t py-16 px-6 text-center">
+        <div class="text-2xl font-bold text-orange-400 mb-6">🐾 猫と開運の家</div>
+        <div class="flex justify-center gap-6 mb-8 text-gray-400">
+            <a href="#" class="hover:text-orange-400 transition">Instagram</a>
+            <a href="#" class="hover:text-orange-400 transition">Twitter</a>
+            <a href="#" class="hover:text-orange-400 transition">Note</a>
+        </div>
+        <p class="text-gray-400 text-sm">&copy; 2024 Cat & Fortune Housecare. All rights reserved.</p>
+        <p class="text-gray-400 text-xs mt-3">お掃除のプロが提案する、猫と人のための開運ライフスタイル</p>
+    </footer>
+
+</body>
+</html>
